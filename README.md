@@ -1,1 +1,1 @@
-# recuperacao-git-otavio-sousa
+chore: estrutura inicial do projeto
